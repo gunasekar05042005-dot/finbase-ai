@@ -1,0 +1,12 @@
+.git
+**/.env*
+**/*.pdf
+**/__pycache__
+**/node_modules
+**/.venv
+**/dist
+backend/data
+backend/vector_store
+evaluation_results
+docs
+tests
